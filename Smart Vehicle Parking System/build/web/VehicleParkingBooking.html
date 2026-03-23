@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>VEHICLE PARKING</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@600;700&family=Ubuntu:wght@400;500&display=swap" rel="stylesheet"> 
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+    <!-- Spinner End -->
+
+
+    <!-- Topbar Start -->
+    
+    <!-- Topbar End -->
+
+
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg bg-white navbar-light shadow sticky-top p-0">
+        <a href="index.html" class="navbar-brand d-flex align-items-center px-4 px-lg-5">
+            <h2 class="m-0 text-primary"><i class="fa fa-car me-3"></i>VEHICLE PARKING</h2>
+        </a>
+        <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <div class="navbar-nav ms-auto p-4 p-lg-0">
+               <a href="UserHome.html" class="nav-item nav-link active">Home</a>
+                <a href="VehicleParkingBooking.html" class="nav-item nav-link">Vehicle Parking Booking</a>
+                <a href="ViewBookings1.jsp" class="nav-item nav-link">View Bookings</a>
+                 <a href="ViewSlotAvailability.jsp" class="nav-item nav-link">View Slot Availability</a>
+                <a href="Notifications1.jsp" class="nav-item nav-link">Notifications</a>
+                <a href="ChangePassword.jsp" class="nav-item nav-link">Change Password</a>
+                <a href="Admin.html" class="nav-item nav-link active">LogOut</a>
+                
+            </div>
+            
+        </div>
+    </nav>
+    <!-- Navbar End -->
+
+
+    <!-- Page Header Start -->
+    
+    <!-- Page Header End -->
+
+
+    <!-- Contact Start -->
+    
+                
+                
+                        <form action="BookingOperation" method="post">
+                            
+                            <h2 align="center">Parking Booking Form</h2>
+                            <table align="center">
+                               
+                              <tr>
+                           
+                                        <td>BOOKING ID</td>
+                                        <td> <input type="text" name="bid"  placeholder="Your Booking ID"></td>
+                                            
+                            </tr>
+                                <tr>
+                            
+                                        <td>SLOT NUMBER</td>
+                                                <td> <select name="sno">
+                                                        <option value="">---Choose Slot Number---</option>
+                                                         <option value="1A">1A</option>
+                                                          <option value="1B">1B</option>
+                                                           <option value="1C">1C</option>
+                                                            <option value="2A">2A</option> 
+                                                            <option value="2B">2B</option>
+                                                            <option value="2C">2C</option>
+                                                            
+                                            </select></td>
+                                       
+                                   
+                            </tr>
+                            
+                                <tr>
+                            
+                                        <td>VEHICLE NUMBER</td>
+                                        <td> <input type="text" name="vno" placeholder="Your Vehicle Number"></td>
+                                    
+                            </tr>
+                            
+                                <tr>
+                           
+                                        <td>VEHICLE MODEL</td>
+                                        <td>  <input type="text" name="vmodel" placeholder="Your Vehicle Model"></td>
+                                       
+                                
+                            </tr>
+                            
+                                <tr>
+                           
+                                        <td>VEHICLE COLOR</td>
+                                        <td> <input type="text" name="vcolor" placeholder="Your Vehicle Color"></td>
+                                    
+                            </tr>
+                           
+                                <tr>
+                            
+                                        <td>DRIVER NAME</td>
+                                        <td>  <input type="text" name="dname" placeholder="Driver Name"></td>
+                                 
+                            </tr>
+                            
+                                <tr>
+                            
+                                        <td>DRIVER CONTACT</td>
+                                        <td>  <input type="text" name="mbno" placeholder="Driver Contact Number"></td>
+                                   
+                            </tr>
+                            <tr>
+                                <td>DATE</td>
+                                <td><input type="date" name="date"></td>
+                            </tr>
+                            <tr>
+                                <td>TIME</td>
+                                <td><input type="time" name="time" placeholder="Time"></td>
+                            </tr>
+                            <tr>
+                                <td>EXPIRY TIME</td>
+                                <td><input type="time" name="exptime" placeholder="Expiry Time"></td>
+                            </tr>
+                            <tr>
+                            <td>PURPOSE</td>
+                            <td> <input type="text" name="purpose" placeholder="Your Purpose"></td>      
+                            </tr>
+                            <tr>
+                            <td>EMAIL</td>
+                            <td> <input type="email" name="email" placeholder="Your Email"></td>
+                                       
+                                    
+                            </tr>
+                            <tr>
+                            <td>RC CARD</td>
+                            <td> <input type="file" name="rccard" placeholder="Choose file"></td>
+                                       
+                                    
+                            </tr>
+                            
+                            <br>
+                            <tr>
+                                
+                                <td>
+                                    
+                                </td>
+                                <td><button style="background-color: red; color: white; padding: 10px 20px; border-radius: 5px;">
+  BOOK
+</button>
+</td>                                
+                                </tr>
+                            </table>
+                        </form>
+    <br>
+    <br>
+   
+                        
+    <!-- Contact End -->
+
+
+    <!-- Footer Start -->
+    
+        <div class="container">
+            <div class="copyright">
+                <div class="row">
+                    <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                        &copy; <a class="border-bottom" href="#">2025</a>, All Rights Reserved.
+
+                        <!--/*** This template is free as long as you keep the footer author’s credit link/attribution link/backlink. If you'd like to use the template without the footer author’s credit link/attribution link/backlink, you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". Thank you for your support. ***/-->
+                        Designed By A8 Team <a class="border-bottom" href="https://htmlcodex.com">HTML Codex</a>
+                    </div>
+                    <div class="col-md-6 text-center text-md-end">
+                        <div class="footer-menu">
+                            <a href="">Home</a>
+                            <a href="">Cookies</a>
+                            <a href="">Help</a>
+                            <a href="">FQAs</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/tempusdominus/js/moment.min.js"></script>
+    <script src="lib/tempusdominus/js/moment-timezone.min.js"></script>
+    <script src="lib/tempusdominus/js/tempusdominus-bootstrap-4.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app>
+             <servlet> 
+               <servlet-name>abc</servlet-name>
+               <servlet-class>AdminLoginServlet</servlet-class>
+            </servlet>
+           <servlet-mapping>
+            <servlet-name>abc</servlet-name>
+            <url-pattern>/AdminLoginOperation</url-pattern>
+          </servlet-mapping>
+           <servlet> 
+               <servlet-name>def</servlet-name>
+               <servlet-class>UserRegServlet</servlet-class>
+            </servlet>
+           <servlet-mapping>
+            <servlet-name>def</servlet-name>
+            <url-pattern>/UserRegOperation</url-pattern>
+          </servlet-mapping>
+          <servlet> 
+               <servlet-name>ghi</servlet-name>
+               <servlet-class>UserLoginServlet</servlet-class>
+            </servlet>
+           <servlet-mapping>
+            <servlet-name>ghi</servlet-name>
+            <url-pattern>/UserLoginOperation</url-pattern>
+          </servlet-mapping>
+          <servlet> 
+               <servlet-name>jkl</servlet-name>
+               <servlet-class>ParkingBookingServlet</servlet-class>
+            </servlet>
+           <servlet-mapping>
+            <servlet-name>jkl</servlet-name>
+            <url-pattern>/BookingOperation</url-pattern>
+          </servlet-mapping>
+</web-app>
